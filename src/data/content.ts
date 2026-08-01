@@ -1,4 +1,4 @@
-export const RESUME_LINK = "https://docs.google.com/document/d/14whOBrmCklPlwmIumzJENtggw4LRebGi/edit?usp=sharing&ouid=101540506680974970019&rtpof=true&sd=true";
+export const RESUME_LINK = "https://drive.google.com/file/d/1H75890TS15KI_NI2EyrnPbS-FPU5sirt/view?usp=drive_link";
 
 export const heroContent = {
   greeting: "Hi, my name is",
